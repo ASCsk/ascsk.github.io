@@ -1,10 +1,8 @@
 # ASCsk portfolio (GitHub Pages)
 
-Static portfolio at [ascsk.github.io](https://ascsk.github.io). **No Jekyll** — content lives in YAML, and a small Python script writes `index.html` for GitHub Pages.
+Static portfolio at [ascsk.github.io](https://ascsk.github.io). Content lives in YAML, and a small Python script writes `index.html` for GitHub Pages.
 
 ## Repository layout
-
-GitHub Pages only serves files from the repo root. The tree is split into **what visitors get** vs **what you edit**:
 
 ```
 ├── index.html              # generated — commit after every build
@@ -70,9 +68,3 @@ Run **`./build.sh`** before push if you changed `content/site.yaml` or `template
 | `gallery` | `hero-thumbs` (default) or `grid` |
 | `description` | List of paragraphs |
 | `images` | `{ src, alt }`; optional `display: hero` or `rotated` |
-
-## Why not move everything?
-
-- **`index.html`** must stay at the root — that’s your GitHub Pages home URL.
-- **`images/`** stays at the root so paths in YAML don’t break and URLs stay short (`/images/...`).
-- **Source** (`content/`, `templates/`, `build.py`) is separate so the root isn’t a flat pile of configs and assets.
