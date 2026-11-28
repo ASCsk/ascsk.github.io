@@ -3,186 +3,279 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>ASCsk Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ASCsk — Portfolio</title>
+    <meta name="description" content="Portfolio of laser-cut frames, woodwork, 3D printing, and maker projects by ASCsk.">
+    <meta property="og:title" content="ASCsk — Portfolio">
+    <meta property="og:description" content="Portfolio of laser-cut frames, woodwork, 3D printing, and maker projects by ASCsk.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ascsk.github.io/">
+    <meta property="og:image" content="https://ascsk.github.io/images/PCCase/PCcase_window.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://ascsk.github.io/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="images/PhotoFrame1/PhotoFrame1.jpg">
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <header>
-        <h1>ASCsk</h1>
-        <p>Engineer | Maker</p>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Primary">
+            <a class="logo" href="#top">ASCsk</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#links">Links</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <section class="about">
-        <h2>About</h2>
-        <p>    I like exploring projects in 3D printing, laser cutting, carpentry, and artistic design. </p>
-        <p>    Right now I'm exploring new way of mixing 3d printing , laser cutting and off the shelf items to create new things. </p>
-        <p>   I very much like up-cycling pc cases. </p>
-    </section>
-
-    <section>
-        <h2>Art / Making Projects</h2>
-
-        <div class="projects">
-
-            <!-- PhotoFrame1 -->
-            <div class="card">
-                <h3>Photo Frames</h3>
-                <div class="card-images">
-                    <img src="images/PhotoFrame1/PhotoFrame1.jpg" alt="Photo Frame 1">
-                    <img src="images/PhotoFrame1/PhotoFrame2.jpg" alt="Photo Frame 2">
-                    <img src="images/PhotoFrame1/PhotoFrame3.jpg" alt="Photo Frame 3">
-                </div>
-                <p>Decorative photo frame lasercut from plywood, no finish, no stain.</p>
+    <div id="top">
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-copy">
+                <p class="eyebrow">Engineer | Maker</p>
+                <h1 id="hero-heading">Making things with lasers, wood, and curiosity</h1>
+                <a class="button" href="#projects">See projects</a>
             </div>
-
-            <!-- PhotoFrame2 -->
-            <div class="card">
-                <h3>Photo Frame 2</h3>
-                <div class="card-images">
-                    <img src="images/PhotoFrame2/FotoFrame2.jpg" class="hero" alt="Photo Frame 2">
-                </div>
-                <p>Another frame with aquatic design elements, handpainted.</p>
+            <div class="hero-visual">
+                <img src="images/PCCase/PCcase_window.jpg" alt="Modded NZXT Phantom 240 PC case with window panel" width="1200" height="800" decoding="async">
             </div>
+        </section>
+    </div>
 
-            <!-- PhotoFrame3 -->
-            <div class="card">
-                <h3>Mandala</h3>
-                <div class="card-images">
-                    <img src="images/PhotoFrame3/Frame.jpg" alt="Mandala">
-                    <div class="portrait-wrapper">
-                        <img src="images/PhotoFrame3/FrameSide.jpg" class="portrait" alt="Mandala">
-                    </div>
-                    <img src="images/PhotoFrame3/FrameStanding.jpg" class="hero" alt="Mandala">
-            
+    <main id="main">
+        <section class="about panel" id="about">
+            <h2>About</h2>
+                <p>I like exploring projects in 3D printing, laser cutting, carpentry, and artistic design.</p>
+                <p>Right now I&#x27;m exploring new ways of mixing 3D printing, laser cutting, and off-the-shelf items to create new things.</p>
+                <p>I very much like up-cycling PC cases.</p>
+        </section>
+
+        <section class="panel" id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <p class="section-intro">Laser cutting, woodwork, paint, and the occasional PC case — click any photo to enlarge.</p>
+
+            <div class="projects">
+            <!-- PROJECTS:BUILD -->
+            <article class="card card--featured" id="pc-nzxt-phantom-240">
+                <header class="card-header">
+                    <h3>NZXT Phantom 240 mod</h3>
+                    <span class="project-year">2017</span> <div class="tags"><span class="tag">pc-mod</span><span class="tag">upcycle</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/PCCase/PCcase_window.jpg" alt="Side panel with window" data-lightbox decoding="async"></div>
+                <div class="card-gallery__thumbs">
+                    <img src="images/PCCase/PCcase_front.jpg" alt="Front of modded case" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/PCCase/PCcase_leds_on.jpg" alt="Case with internal lighting on" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/PCCase/Original.jpg" alt="Stock NZXT Phantom 240 for comparison" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/PCCase/PCcase_front_leds_on.jpg" alt="Front with LEDs on" loading="lazy" data-lightbox decoding="async">
                 </div>
-                <p>A frame with arabesque theme, which is one of my favourites.</p>
-            </div>
-
-            <!-- RecipesBox -->
-            <div class="card">
-                <h3>Recipes Box</h3>
-                <div class="card-images">
-                    <img src="images/RecipesBox/RB_Front.jpg" alt="Recipes Box Front">
-                    <img src="images/RecipesBox/RB_Back.jpg" alt="Recipes Box Back">
-                    <img src="images/RecipesBox/RB_Open.jpg" alt="Recipes Box Open">
-                    <img src="images/RecipesBox/RB_Sides.jpg" alt="Recipes Box Sides">
                 </div>
-                <p>Custom recipe box.</p>
-            </div>
-
-            <!-- SpiceDisplay -->
-            <div class="card">
-                <h3>Spice Display</h3>
-                <div class="card-images">
-                    <img src="images/SpiceDisplay/SpicesDisplay.jpg" alt="Spice Display">
-                    <img src="images/SpiceDisplay/SpicesDisplay2.jpg" alt="Spice Display">
+                <div class="card-copy">
+                    <p>A NZXT Phantom 240 PC case I modded when I started this journey (2017). I still use it today.</p><p>Original case photo included for comparison.</p>
                 </div>
-                <p>Custom spice display.</p>
-            </div>
+            </article>
 
-            <!-- TexturedPaintings -->
-            <div class="card-images">
-                <img src="images/TexturedPaintings/Paintings_in_wall.jpg" class="hero" alt="Main painting">
-
-                <!-- Portrait image wrapper -->
-                <div class="portrait-wrapper">
-                    <img src="images/TexturedPaintings/Painting_in_stand.jpg" class="portrait" alt="Painting in stand">
+            <article class="card card--featured" id="truncated-octahedron-lamp">
+                <header class="card-header">
+                    <h3>Truncated Octahedron Lamp</h3>
+                    <div class="tags"><span class="tag">lighting</span><span class="tag">prototype</span><span class="tag">3d-print</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/TruncatedOctahedronLamp/Lamp1.png" alt="Truncated octahedron lamp prototype" data-lightbox decoding="async"></div>
                 </div>
-            </div>
-
-            <!-- TissueBox -->
-            <div class="card">
-                <h3>Tissue Boxes</h3>
-                <div class="card-images">
-                    <img src="images/TissueBox/TB_Side_1.jpg" alt="Tissue Box Side 1">
-                    <img src="images/TissueBox/TB_Side_2.jpg" alt="Tissue Box Side 2">
-                    <img src="images/TissueBox/TB_side_3.jpg" alt="Tissue Box Side 3">
-                    <img src="images/TissueBox/TB_Top.jpg" class="rotated" alt="Extra painting">
-
+                <div class="card-copy">
+                    <p>Custom truncated octahedron lamp. Prototype — the idea is multiple layers and brass highlights.</p>
                 </div>
-                <p>Custom tissue boxes oil finished.</p>
-            </div>
+            </article>
 
-            <!-- Mandala -->
-            <div class="card">
-                <h3>Mandala</h3>
-                <div class="card-images">
-                    <img src="images/Mandala/Mandala.jpeg" class="hero" alt="Mandala">
-                    <div class="portrait-wrapper">
-                        <img src="images/Mandala/Mandala_process.jpg" class="portrait" alt="Mandala">
-                    </div>
-                    
+            <article class="card card--featured" id="photo-frames-plywood">
+                <header class="card-header">
+                    <h3>Plywood Photo Frames</h3>
+                    <div class="tags"><span class="tag">laser</span><span class="tag">wood</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/PhotoFrame1/PhotoFrame1.jpg" alt="Laser-cut plywood frame" data-lightbox decoding="async"></div>
+                <div class="card-gallery__thumbs">
+                    <img src="images/PhotoFrame1/PhotoFrame2.jpg" alt="Frame detail" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/PhotoFrame1/PhotoFrame3.jpg" alt="Frame on display" loading="lazy" data-lightbox decoding="async">
                 </div>
-                <p>An open mandala design wich I cut and painted. There is a second one there which I was also working on, but I can't find photos of it.</p>
-            </div>
-
-            <!-- TruncatedOctahedronLamp -->
-            <div class="card">
-                <h3>Truncated Octahedron Lamp</h3>
-                <div class="card-images">
-                    <img src="images/TruncatedOctahedronLamp/Lamp1.png" class="hero" alt="Truncated Octahedron Lamp Front">
-
-            
                 </div>
-                <p>Custom truncated octahedron lamp. This is a prototype, the idea would be to have multiple layers and brass highlights</p>
-            </div>
-
-            <!-- Rose -->
-            <div class="card">
-                <h3>The Rose</h3>
-                <div class="card-images">
-                    <img src="images/Rose/Rose.jpg" class="hero" alt="Rose">
-            
-            
+                <div class="card-copy">
+                    <p>Decorative photo frames laser-cut from plywood, no finish, no stain.</p>
                 </div>
-                <p>Wooden decorative piece representing and spelling rose.</p>
-            </div>
+            </article>
 
-            <!-- Christmas Ornaments -->
-            <div class="card">
-                <h3>Christmas Ornaments</h3>
-                <div class="card-images">
-                    <img src="images/ChristmasOrnaments/Ornaments1.jpg" class="hero" alt="Christmas Ornaments">
-            
-            
+            <article class="card" id="photo-frame-aquatic">
+                <header class="card-header">
+                    <h3>Aquatic Photo Frame</h3>
+                    <div class="tags"><span class="tag">laser</span><span class="tag">paint</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/PhotoFrame2/FotoFrame2.jpg" alt="Hand-painted aquatic photo frame" data-lightbox decoding="async"></div>
                 </div>
-                <p>Handpainted custom christmas ornaments.</p>
-            </div>
-
-            <!-- NZXT Phantom 240 mod -->
-            <div class="card">
-                <h3>NZXT Phantom 240 mod</h3>
-                <div class="card-images">
-                    <img src="images/PCCase/PCcase_window.jpg" class="hero" alt="NZXT Phantom 240 mod Side 1">
-                    <img src="images/PCCase/PCcase_front.jpg" class="portrait" alt="NZXT Phantom 240 mod Front 1">
-                    <img src="images/PCCase/PCcase_leds_on.jpg" alt="NZXT Phantom 240 mod Side 3">
-                    <img src="images/PCCase/Original.jpg" alt="NZXT Phantom 240 original">
-                    <img src="images/PCCase/PCcase_front_leds_on.jpg" alt="NZXT Phantom 240 Front 2">
+                <div class="card-copy">
+                    <p>Frame with aquatic design elements, hand-painted.</p>
                 </div>
-                <p>This is a NZXT Phantom 240 PC case that I modded way back when I started this journey (2017).</p>
-                <p>I still use it today!</p>
-                <p>I added the original case for comparison.</p>
+            </article>
+
+            <article class="card" id="photo-frame-arabesque">
+                <header class="card-header">
+                    <h3>Arabesque Photo Frame</h3>
+                    <div class="tags"><span class="tag">laser</span><span class="tag">wood</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/PhotoFrame3/FrameStanding.jpg" alt="Frame standing on a shelf" data-lightbox decoding="async"></div>
+                <div class="card-gallery__thumbs">
+                    <img src="images/PhotoFrame3/Frame.jpg" alt="Arabesque frame" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/PhotoFrame3/FrameSide.jpg" alt="Side view of arabesque frame" loading="lazy" data-lightbox decoding="async">
+                </div>
+                </div>
+                <div class="card-copy">
+                    <p>A frame with an arabesque theme — one of my favourites.</p>
+                </div>
+            </article>
+
+            <article class="card" id="recipes-box">
+                <header class="card-header">
+                    <h3>Recipes Box</h3>
+                    <div class="tags"><span class="tag">laser</span><span class="tag">wood</span><span class="tag">kitchen</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/RecipesBox/RB_Front.jpg" alt="Recipe box" data-lightbox decoding="async"></div>
+                <div class="card-gallery__thumbs">
+                    <img src="images/RecipesBox/RB_Back.jpg" alt="Recipe box" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/RecipesBox/RB_Open.jpg" alt="Recipe box" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/RecipesBox/RB_Sides.jpg" alt="Recipe box" loading="lazy" data-lightbox decoding="async">
+                </div>
+                </div>
+                <div class="card-copy">
+                    <p>Custom recipe box.</p>
+                </div>
+            </article>
+
+            <article class="card" id="spice-display">
+                <header class="card-header">
+                    <h3>Spice Display</h3>
+                    <div class="tags"><span class="tag">laser</span><span class="tag">wood</span><span class="tag">kitchen</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/SpiceDisplay/SpicesDisplay.jpg" alt="Wall spice display" data-lightbox decoding="async"></div>
+                <div class="card-gallery__thumbs">
+                    <img src="images/SpiceDisplay/SpicesDisplay2.jpg" alt="Spice display" loading="lazy" data-lightbox decoding="async">
+                </div>
+                </div>
+                <div class="card-copy">
+                    <p>Custom spice display.</p>
+                </div>
+            </article>
+
+            <article class="card" id="textured-paintings">
+                <header class="card-header">
+                    <h3>Textured Paintings</h3>
+                    <div class="tags"><span class="tag">art</span><span class="tag">paint</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/TexturedPaintings/Paintings_in_wall.jpg" alt="Paintings hung on wall" data-lightbox decoding="async"></div>
+                <div class="card-gallery__thumbs">
+                    <img src="images/TexturedPaintings/Painting_in_stand.jpg" alt="Painting on display stand" loading="lazy" data-lightbox decoding="async">
+                </div>
+                </div>
+                <div class="card-copy">
+                    <p>Textured paintings on wall and on a stand.</p>
+                </div>
+            </article>
+
+            <article class="card" id="tissue-boxes">
+                <header class="card-header">
+                    <h3>Tissue Boxes</h3>
+                    <div class="tags"><span class="tag">laser</span><span class="tag">wood</span><span class="tag">oil-finish</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/TissueBox/TB_Side_1.jpg" alt="Tissue box side view" data-lightbox decoding="async"></div>
+                <div class="card-gallery__thumbs">
+                    <img src="images/TissueBox/TB_Side_2.jpg" alt="Tissue box" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/TissueBox/TB_side_3.jpg" alt="Tissue box" loading="lazy" data-lightbox decoding="async">
+                    <img src="images/TissueBox/TB_Top.jpg" alt="Tissue box top" class="rotated" loading="lazy" data-lightbox decoding="async">
+                </div>
+                </div>
+                <div class="card-copy">
+                    <p>Custom tissue boxes with oil finish.</p>
+                </div>
+            </article>
+
+            <article class="card" id="open-mandala">
+                <header class="card-header">
+                    <h3>Open Mandala</h3>
+                    <div class="tags"><span class="tag">laser</span><span class="tag">paint</span></div>
+                </header>
+                <div class="card-gallery card-gallery--grid">
+                <div class="card-gallery__thumbs">
+                    <img src="images/Mandala/Mandala.jpeg" alt="Finished open mandala piece" data-lightbox decoding="async">
+                    <img src="images/Mandala/Mandala_process.jpg" alt="Mandala work in progress" loading="lazy" data-lightbox decoding="async">
+                </div>
+                </div>
+                <div class="card-copy">
+                    <p>An open mandala design I cut and painted. A second piece was in progress; photos of it are missing.</p>
+                </div>
+            </article>
+
+            <article class="card" id="the-rose">
+                <header class="card-header">
+                    <h3>The Rose</h3>
+                    <div class="tags"><span class="tag">laser</span><span class="tag">wood</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/Rose/Rose.jpg" alt="Rose wooden word art" data-lightbox decoding="async"></div>
+                </div>
+                <div class="card-copy">
+                    <p>Wooden decorative piece that represents and spells “rose”.</p>
+                </div>
+            </article>
+
+            <article class="card" id="christmas-ornaments">
+                <header class="card-header">
+                    <h3>Christmas Ornaments</h3>
+                    <div class="tags"><span class="tag">paint</span><span class="tag">seasonal</span></div>
+                </header>
+                <div class="card-gallery">
+                <div class="card-gallery__hero"><img src="images/ChristmasOrnaments/Ornaments1.jpg" alt="Hand-painted Christmas ornaments" data-lightbox decoding="async"></div>
+                </div>
+                <div class="card-copy">
+                    <p>Hand-painted custom Christmas ornaments.</p>
+                </div>
+            </article>
+            <!-- /PROJECTS:BUILD -->
             </div>
+        </section>
 
-        </div>
-    </section>
+        <section class="links panel" id="links">
+            <h2>Links</h2>
+            <p class="link-row">
+                <a href="https://github.com/ascsk">GitHub</a> · <a href="https://www.linkedin.com/in/andre-de-sousa-costa/">LinkedIn</a> · <a href="https://buymeacoffee.com/ascsk">Buy me a coffee</a>
+            </p>
+        </section>
+    </main>
 
-    <section class="links">
-        <h2>Links</h2>
-        <p>
-            <a href="https://github.com/ascsk">GitHub</a> |
-            <a href="https://www.linkedin.com/in/andre-de-sousa-costa/">LinkedIn</a> |
-            <a href="https://buymeacoffee.com/ascsk">Buymeacoffee</a>    
-        </p>
-    </section>
-
-    <footer>
-        <p>© 2026 ascsk</p>
+    <footer class="site-footer">
+        <p>© 2026 ASCsk</p>
     </footer>
 
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+        <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+        <button type="button" class="lightbox-prev" aria-label="Previous image">‹</button>
+        <figure class="lightbox-figure">
+            <img class="lightbox-image" src="" alt="">
+            <figcaption class="lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-next" aria-label="Next image">›</button>
+    </div>
+
+    <script src="js/site.js" defer></script>
 </body>
 
 </html>

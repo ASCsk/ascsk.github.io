@@ -1,0 +1,147 @@
+site:
+  title: ASCsk
+  tagline: Engineer | Maker
+  description: Portfolio of laser-cut frames, woodwork, 3D printing, and maker projects by ASCsk.
+  url: https://ascsk.github.io
+  year: 2026
+  social_image: images/PCCase/PCcase_window.jpg
+  hero:
+    image: images/PCCase/PCcase_window.jpg
+    image_alt: Modded NZXT Phantom 240 PC case with window panel
+    headline: Making things with lasers, wood, and curiosity
+    cta_label: See projects
+    cta_target: "#projects"
+
+about:
+  paragraphs:
+    - I like exploring projects in 3D printing, laser cutting, carpentry, and artistic design.
+    - Right now I'm exploring new ways of mixing 3D printing, laser cutting, and off-the-shelf items to create new things.
+    - I very much like up-cycling PC cases.
+
+links:
+  - label: GitHub
+    url: https://github.com/ascsk
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/andre-de-sousa-costa/
+  - label: Buy me a coffee
+    url: https://buymeacoffee.com/ascsk
+
+projects:
+  - id: pc-nzxt-phantom-240
+    title: NZXT Phantom 240 mod
+    year: 2017
+    tags: [pc-mod, upcycle]
+    featured: true
+    description:
+      - A NZXT Phantom 240 PC case I modded when I started this journey (2017). I still use it today.
+      - Original case photo included for comparison.
+    images:
+      - { src: images/PCCase/PCcase_window.jpg, alt: Side panel with window, display: hero }
+      - { src: images/PCCase/PCcase_front.jpg, alt: Front of modded case }
+      - { src: images/PCCase/PCcase_leds_on.jpg, alt: Case with internal lighting on }
+      - { src: images/PCCase/Original.jpg, alt: Stock NZXT Phantom 240 for comparison }
+      - { src: images/PCCase/PCcase_front_leds_on.jpg, alt: Front with LEDs on }
+
+  - id: truncated-octahedron-lamp
+    title: Truncated Octahedron Lamp
+    tags: [lighting, prototype, 3d-print]
+    featured: true
+    description:
+      - Custom truncated octahedron lamp. Prototype — the idea is multiple layers and brass highlights.
+    images:
+      - { src: images/TruncatedOctahedronLamp/Lamp1.png, alt: Truncated octahedron lamp prototype, display: hero }
+
+  - id: photo-frames-plywood
+    title: Plywood Photo Frames
+    tags: [laser, wood]
+    featured: true
+    description:
+      - Decorative photo frames laser-cut from plywood, no finish, no stain.
+    images:
+      - { src: images/PhotoFrame1/PhotoFrame1.jpg, alt: Laser-cut plywood frame, front view }
+      - { src: images/PhotoFrame1/PhotoFrame2.jpg, alt: Frame detail }
+      - { src: images/PhotoFrame1/PhotoFrame3.jpg, alt: Frame on display }
+
+  - id: photo-frame-aquatic
+    title: Aquatic Photo Frame
+    tags: [laser, paint]
+    description:
+      - Frame with aquatic design elements, hand-painted.
+    images:
+      - { src: images/PhotoFrame2/FotoFrame2.jpg, alt: Hand-painted aquatic photo frame, display: hero }
+
+  - id: photo-frame-arabesque
+    title: Arabesque Photo Frame
+    tags: [laser, wood]
+    description:
+      - A frame with an arabesque theme — one of my favourites.
+    images:
+      - { src: images/PhotoFrame3/Frame.jpg, alt: Arabesque frame, face on }
+      - { src: images/PhotoFrame3/FrameSide.jpg, alt: Side view of arabesque frame, display: portrait }
+      - { src: images/PhotoFrame3/FrameStanding.jpg, alt: Frame standing on a shelf, display: hero }
+
+  - id: recipes-box
+    title: Recipes Box
+    tags: [laser, wood, kitchen]
+    description:
+      - Custom recipe box.
+    images:
+      - { src: images/RecipesBox/RB_Front.jpg, alt: Recipe box, front }
+      - { src: images/RecipesBox/RB_Back.jpg, alt: Recipe box, back }
+      - { src: images/RecipesBox/RB_Open.jpg, alt: Recipe box, open }
+      - { src: images/RecipesBox/RB_Sides.jpg, alt: Recipe box, sides }
+
+  - id: spice-display
+    title: Spice Display
+    tags: [laser, wood, kitchen]
+    description:
+      - Custom spice display.
+    images:
+      - { src: images/SpiceDisplay/SpicesDisplay.jpg, alt: Wall spice display }
+      - { src: images/SpiceDisplay/SpicesDisplay2.jpg, alt: Spice display, alternate angle }
+
+  - id: textured-paintings
+    title: Textured Paintings
+    tags: [art, paint]
+    description:
+      - Textured paintings on wall and on a stand.
+    images:
+      - { src: images/TexturedPaintings/Paintings_in_wall.jpg, alt: Paintings hung on wall, display: hero }
+      - { src: images/TexturedPaintings/Painting_in_stand.jpg, alt: Painting on display stand, display: portrait }
+
+  - id: tissue-boxes
+    title: Tissue Boxes
+    tags: [laser, wood, oil-finish]
+    description:
+      - Custom tissue boxes with oil finish.
+    images:
+      - { src: images/TissueBox/TB_Side_1.jpg, alt: Tissue box side view }
+      - { src: images/TissueBox/TB_Side_2.jpg, alt: Tissue box, another side }
+      - { src: images/TissueBox/TB_side_3.jpg, alt: Tissue box, third side }
+      - { src: images/TissueBox/TB_Top.jpg, alt: Tissue box top, display: rotated }
+
+  - id: open-mandala
+    title: Open Mandala
+    tags: [laser, paint]
+    gallery: grid
+    description:
+      - An open mandala design I cut and painted. A second piece was in progress; photos of it are missing.
+    images:
+      - { src: images/Mandala/Mandala.jpeg, alt: Finished open mandala piece }
+      - { src: images/Mandala/Mandala_process.jpg, alt: Mandala work in progress }
+
+  - id: the-rose
+    title: The Rose
+    tags: [laser, wood]
+    description:
+      - Wooden decorative piece that represents and spells “rose”.
+    images:
+      - { src: images/Rose/Rose.jpg, alt: Rose wooden word art, display: hero }
+
+  - id: christmas-ornaments
+    title: Christmas Ornaments
+    tags: [paint, seasonal]
+    description:
+      - Hand-painted custom Christmas ornaments.
+    images:
+      - { src: images/ChristmasOrnaments/Ornaments1.jpg, alt: Hand-painted Christmas ornaments, display: hero }
