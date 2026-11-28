@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{SITE_TITLE}} — Portfolio</title>
+    <meta name="description" content="{{META_DESCRIPTION}}">
+    <meta property="og:title" content="{{SITE_TITLE}} — Portfolio">
+    <meta property="og:description" content="{{META_DESCRIPTION}}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{SITE_URL}}/">
+    <meta property="og:image" content="{{SITE_URL}}/{{SOCIAL_IMAGE}}">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="{{SITE_URL}}/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/PhotoFrame1/PhotoFrame1.jpg">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Primary">
+            <a class="logo" href="#top">{{SITE_TITLE}}</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#links">Links</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="top">
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-copy">
+                <p class="eyebrow">{{SITE_TAGLINE}}</p>
+                <h1 id="hero-heading">{{HERO_HEADLINE}}</h1>
+                <a class="button" href="{{HERO_CTA_TARGET}}">{{HERO_CTA_LABEL}}</a>
+            </div>
+            <div class="hero-visual">
+                <img src="{{HERO_IMAGE}}" alt="{{HERO_IMAGE_ALT}}" width="1200" height="800" decoding="async">
+            </div>
+        </section>
+    </div>
+
+    <main id="main">
+        <section class="about panel" id="about">
+            <h2>About</h2>
+{{ABOUT_HTML}}
+        </section>
+
+        <section class="panel" id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Projects</h2>
+            <p class="section-intro">Laser cutting, woodwork, paint, and the occasional PC case — click any photo to enlarge.</p>
+
+            <div class="projects">
+            <!-- PROJECTS:BUILD -->
+            <!-- /PROJECTS:BUILD -->
+            </div>
+        </section>
+
+        <section class="links panel" id="links">
+            <h2>Links</h2>
+            <p class="link-row">
+                {{LINKS_HTML}}
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© {{COPY_YEAR}} {{SITE_TITLE}}</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+        <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+        <button type="button" class="lightbox-prev" aria-label="Previous image">‹</button>
+        <figure class="lightbox-figure">
+            <img class="lightbox-image" src="" alt="">
+            <figcaption class="lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-next" aria-label="Next image">›</button>
+    </div>
+
+    <script src="js/site.js" defer></script>
+</body>
+
+</html>
