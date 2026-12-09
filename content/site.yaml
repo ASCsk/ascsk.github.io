@@ -132,7 +132,7 @@ projects:
     title: The Rose
     tags: [laser, wood]
     description:
-      - Wooden decorative piece that represents and spells “rose”.
+      - Wooden decorative piece that represents and spells “rosa”.
     images:
       - { src: images/Rose/Rose.jpg, alt: Rose wooden word art, display: hero }
 
@@ -143,3 +143,13 @@ projects:
       - Hand-painted custom Christmas ornaments.
     images:
       - { src: images/ChristmasOrnaments/Ornaments1.jpg, alt: Hand-painted Christmas ornaments, display: hero }
+
+  - id: pc-nzxt-phantom-240
+    title: Fuchsia & New Balance
+    year: 2026
+    tags: [3d-print, design, shoes]
+    featured: true
+    description:
+      - 
+    images:
+      - { src: images/NB204L/FNB.jpeg, alt: Printed shoe design, display: hero }
