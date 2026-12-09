@@ -90,7 +90,12 @@ def render_gallery(images: list[dict], project_title: str, layout: str) -> str:
                 display = "default"
             thumb_lines.append(img_tag(src, alt, display, lazy=True if hero_idx is not None or j > 0 else False))
         inner = "\n                    ".join(thumb_lines)
-        parts.append(f'<div class="card-gallery__thumbs">\n                    {inner}\n                </div>')
+        thumbs_cls = "card-gallery__thumbs"
+        if len(thumbs) == 1:
+            thumbs_cls += " card-gallery__thumbs--single"
+        parts.append(
+            f'<div class="{thumbs_cls}">\n                    {inner}\n                </div>'
+        )
 
     parts.append("</div>")
     return "\n                ".join(parts)
@@ -128,9 +133,26 @@ def render_project(project: dict) -> str:
 
 
 def render_projects(projects: list[dict]) -> str:
-    featured = [p for p in projects if p.get("featured")]
-    rest = [p for p in projects if not p.get("featured")]
-    ordered = featured + rest
+    """Newest year first. Undated projects sit just above the oldest dated ones."""
+    dated = [p for p in projects if p.get("year") not in (None, "")]
+    undated = [p for p in projects if p.get("year") in (None, "")]
+    ordered = sorted(dated, key=lambda p: -int(p["year"]))
+
+    if undated and ordered:
+        min_year = min(int(p["year"]) for p in dated)
+        result: list[dict] = []
+        inserted = False
+        for p in ordered:
+            if not inserted and int(p["year"]) == min_year:
+                result.extend(undated)
+                inserted = True
+            result.append(p)
+        if not inserted:
+            result.extend(undated)
+        ordered = result
+    else:
+        ordered = ordered + undated
+
     return "\n\n".join(render_project(p) for p in ordered)
 
 

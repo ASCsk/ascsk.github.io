@@ -317,6 +317,19 @@ main {
     transform: rotate(-90deg) scale(0.92);
 }
 
+/* Hero + one secondary (e.g. product shot + GIF): centered, ~half width */
+.card-gallery__thumbs--single {
+    display: flex;
+    justify-content: center;
+}
+
+.card-gallery__thumbs--single img {
+    width: 50%;
+    max-width: 28rem;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+
 /* Links */
 .links {
     text-align: center;
